@@ -15,8 +15,8 @@ const char* WIFI_SSID     = "Redmi Note 11";
 const char* WIFI_PASSWORD = "123456789";
 
 // ---- Firebase (your project) ----
-const char* API_KEY      = "AIzaSyDBerQayU4MiXxsUZ09N_XcAbpcLNiP9xs";
-const char* DATABASE_URL = "https://motor-control-c1402-default-rtdb.firebaseio.com";
+const char* API_KEY      = "";
+const char* DATABASE_URL = "";
 
 // ================= L298N pins =================
 // Channel A (was already in your code)
